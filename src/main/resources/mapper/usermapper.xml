@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd" >
+<mapper namespace="com.example.demo.Test.mapper.UserexMapper">
+    <resultMap id="orderMap" type="com.example.demo.Test.model.uservo">
+        <result property="age" column="age"/>
+        <result property="id" column="id"/>
+        <result property="address" column="address"/>
+    </resultMap>
+    <select id="selectOrders" resultMap="orderMap">
+        select o.id, u.age,u.address
+        from user as o left join  userex as u on  o.id = u.id
+    </select>
+</mapper>
