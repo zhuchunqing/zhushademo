@@ -6,8 +6,6 @@ import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 @SpringBootApplication
 @MapperScan("com.example.demo.Test.mapper")
-//@ComponentScan({ "com.example.demo.Test.Mapper" })
-//@MapperScan("com.example.demo.Test.Mapper")
 public class DemoApplication {
 
     public static void main(String[] args) {

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.github.repo.mapper.RepoMapper">
+    <!-- 根据owner和repoName查询缓存 -->
+    <select id="selectByOwnerAndRepoName" resultType="com.github.repo.model.RepoEntity">
+        SELECT * FROM github_repos
+        WHERE owner = #{owner} AND repo_name = #{repoName}
+    </select>
+</mapper>
